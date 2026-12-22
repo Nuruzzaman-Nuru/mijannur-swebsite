@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Curriculum vitae of Md. Mijanur Rahman, journalist and staff reporter.">
+    <title>CV - Md. Mijanur Rahman</title>
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: Georgia, "Times New Roman", "Noto Serif Bengali", serif;
+            color: #202a32;
+            background: #e9edf0;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 28px 16px;
+            font-size: 15px;
+            line-height: 1.55;
+        }
+
+        .cv-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 210mm;
+            margin: 0 auto 14px;
+        }
+
+        .cv-toolbar a,
+        .cv-toolbar button {
+            border: 0;
+            background: #145b4a;
+            color: #fff;
+            padding: 10px 14px;
+            border-radius: 4px;
+            font: inherit;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .cv-sheet {
+            width: min(100%, 210mm);
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 18mm 19mm;
+            background: #fff;
+            box-shadow: 0 8px 32px rgb(25 42 50 / 12%);
+        }
+
+        .cv-header {
+            text-align: center;
+            padding-bottom: 18px;
+            border-bottom: 2px solid #145b4a;
+        }
+
+        h1 {
+            margin: 0;
+            color: #143e38;
+            font-size: 31px;
+            line-height: 1.2;
+            text-transform: uppercase;
+        }
+
+        .cv-role { margin: 5px 0 2px; font-size: 19px; }
+        .cv-outlets { margin: 0 0 10px; font-style: italic; }
+        .cv-contact { margin: 2px 0; overflow-wrap: anywhere; }
+        .cv-contact a { color: inherit; text-decoration: none; }
+
+        section { margin-top: 21px; }
+
+        h2 {
+            margin: 0 0 8px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #7d8d89;
+            color: #143e38;
+            font-size: 17px;
+            text-transform: uppercase;
+        }
+
+        p { margin: 4px 0; }
+        .job { margin: 11px 0 15px; break-inside: avoid; }
+        .job-heading { display: flex; justify-content: space-between; gap: 12px; }
+        .job-title, .school-title { font-weight: 700; }
+        .job-organization { font-weight: 700; }
+        ul { margin: 5px 0 0; padding-left: 21px; }
+        li { margin: 2px 0; }
+        .education-item { margin: 10px 0; break-inside: avoid; }
+
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 3px 14px;
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .personal-info { width: 100%; border-collapse: collapse; }
+        .personal-info td { padding: 3px 6px; vertical-align: top; }
+        .personal-info td:first-child { width: 34%; font-weight: 700; }
+        .declaration { margin-top: 22px; }
+        .signature { margin-top: 30px; text-align: right; font-weight: 700; }
+
+        @media (max-width: 600px) {
+            body { padding: 12px 8px; }
+            .cv-sheet { padding: 24px 20px; }
+            h1 { font-size: 25px; }
+            .skills-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .job-heading { display: block; }
+        }
+
+        @media print {
+            @page { size: A4; margin: 14mm; }
+            :root { background: #fff; }
+            body { padding: 0; font-size: 10.5pt; }
+            .cv-toolbar { display: none; }
+            .cv-sheet { width: auto; min-height: 0; margin: 0; padding: 0; box-shadow: none; }
+            section { margin-top: 16px; }
+            a { color: inherit; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="cv-toolbar" aria-label="CV actions">
+        <a href="index.html">M TV-তে ফিরে যান</a>
+        <button type="button" onclick="window.print()">PDF ডাউনলোড করুন</button>
+    </nav>
+
+    <main class="cv-sheet">
+        <header class="cv-header">
+            <h1>Md. Mijanur Rahman</h1>
+            <p class="cv-role">Staff Reporter</p>
+            <p class="cv-outlets">Staff Reporter, Dainik Janatar Deshkantha | Joy TV | Channel 21</p>
+            <p class="cv-contact">Bochaganj, Dinajpur, Bangladesh</p>
+            <p class="cv-contact">Phone: <a href="tel:+8801916792386">+880 1916792386</a></p>
+            <p class="cv-contact">Email: <a href="mailto:rahmanmdmijanur084@gmail.com">rahmanmdmijanur084@gmail.com</a></p>
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <p>Dedicated and responsible journalist with experience in local news reporting, interviewing, field investigation, report writing, and communication. Strong computer knowledge with excellent interpersonal and organizational skills. Seeking a challenging position where I can contribute effectively while developing my professional career.</p>
+        </section>
+
+        <section>
+            <h2>Professional Experience</h2>
+            <article class="job">
+                <div class="job-heading"><span class="job-title">Staff Reporter</span><span>Present</span></div>
+                <p class="job-organization">Dainik Janatar Deshkantha</p>
+                <ul>
+                    <li>Covered local and national news, conducted interviews, and verified information from reliable sources.</li>
+                    <li>Prepared accurate news reports and collaborated with the editorial team to ensure timely publication.</li>
+                </ul>
+            </article>
+            <article class="job">
+                <div class="job-heading"><span class="job-title">Staff Reporter</span><span>Present</span></div>
+                <p class="job-organization">Joy TV</p>
+                <ul>
+                    <li>Reported breaking news and current affairs.</li>
+                    <li>Gathered information through field investigations and interviews.</li>
+                    <li>Produced accurate news content under strict deadlines.</li>
+                </ul>
+            </article>
+            <article class="job">
+                <div class="job-heading"><span class="job-title">Bochaganj Upazila Correspondent</span><span>Present</span></div>
+                <p class="job-organization">Channel 21</p>
+                <ul>
+                    <li>Reported local news and events from Bochaganj Upazila.</li>
+                    <li>Collected news information and conducted field reporting.</li>
+                    <li>Covered important local developments and community-related issues.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <article class="education-item">
+                <p class="school-title">B.Sc. (Honours)</p>
+                <p>Polytechnical Institute Diploma and Engineering, Dinajpur</p>
+                <p>Graduated: 2010</p>
+            </article>
+            <article class="education-item">
+                <p class="school-title">Higher Secondary Certificate (HSC)</p>
+                <p>Mainul Hasan College | Dinajpur Board | Humanities</p>
+                <p>Passed: 2006</p>
+            </article>
+            <article class="education-item">
+                <p class="school-title">Secondary School Certificate (SSC)</p>
+                <p>Mohona Mangalpur High School | Dinajpur Board | Science</p>
+                <p>Passed: 2003</p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>News Reporting</li><li>Report Writing</li><li>Communication</li>
+                <li>Presentation</li><li>MS Word</li><li>MS Excel</li>
+                <li>MS Access</li><li>MS PowerPoint</li><li>Internet Browsing</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Language Proficiency</h2>
+            <p><strong>Bengali:</strong> Native proficiency in reading, writing and speaking.</p>
+            <p><strong>English:</strong> Good command in reading, writing and speaking.</p>
+        </section>
+
+        <section>
+            <h2>Personal Information</h2>
+            <table class="personal-info">
+                <tbody>
+                    <tr><td>Name</td><td>Md. Mijanur Rahman</td></tr>
+                    <tr><td>Father's Name</td><td>Md. Mofij Uddin</td></tr>
+                    <tr><td>Mother's Name</td><td>Mst. Mofiron</td></tr>
+                    <tr><td>Date of Birth</td><td>28 August 1986</td></tr>
+                    <tr><td>Nationality</td><td>Bangladeshi</td></tr>
+                    <tr><td>Religion</td><td>Islam</td></tr>
+                    <tr><td>Marital Status</td><td>Married</td></tr>
+                    <tr><td>Gender</td><td>Male</td></tr>
+                    <tr><td>Blood Group</td><td>B+</td></tr>
+                    <tr><td>Permanent Address</td><td>Village: Doula, Hatmadhohpur, Bochaganj, Dinajpur</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Reading Books</li><li>Travelling</li><li>Playing Games</li><li>Social Welfare Activities</li>
+            </ul>
+        </section>
+
+        <section class="declaration">
+            <h2>Declaration</h2>
+            <p>I hereby declare that all information stated above is true and correct to the best of my knowledge and belief.</p>
+            <p class="signature">Md. Mijanur Rahman</p>
+        </section>
+    </main>
+</body>
+</html>
